@@ -1,0 +1,10 @@
+# GitHub Enterprise Repository Scanner Dependencies
+
+# HTTP requests for REST API calls
+requests>=2.32.0
+
+# Environment variable management
+python-dotenv>=1.1.0
+
+# Progress bars for user feedback
+tqdm>=4.67.0
